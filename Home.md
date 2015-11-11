@@ -1,0 +1,1 @@
+* [How build VLD using previous version of VS]
