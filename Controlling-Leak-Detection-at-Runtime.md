@@ -3,7 +3,7 @@ Using the default configuration, VLD's memory leak detection will be enabled dur
 **VLDDisable**
 This function disables memory leak detection. After calling this function, memory leak detection will remain disabled until it is explicitly re-enabled via a call to VLDEnable.
 
-{{ void VLDDisable (void); }}
+`void VLDDisable (void);`
 : **Arguments:**
 : This function accepts no arguments.
 
@@ -16,7 +16,7 @@ This function disables memory leak detection. After calling this function, memor
 **VLDEnable**
 This function enables memory leak detection if it was previously disabled. After calling this function, memory leak detection will remain enabled unless it is explicitly disabled again via a call to VLDDisable().
 
-{{ void VLDEnable (void); }}
+`void VLDEnable (void);`
 : **Arguments:**
 : This function accepts no arguments.
 
