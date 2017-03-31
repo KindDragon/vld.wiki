@@ -16,8 +16,8 @@ To use VLD with your project, follow these simple steps:
 2. If your program contains one or more DLLs that you would also like to check for memory leaks, then also include _vld.h_ in at least one source file from each DLL to be included in leak detection. 
 3. Build the debug version of your program. 
 
-: **Note**: Unlike earlier (pre-1.9) versions of VLD, it is now acceptable to include _vld.h_ in every source file, or to include it in a common header that is included by many or all source files. Only one copy of the VLD code will be loaded into the process, regardless of how many source files include _vld.h_.
+> **Note**: Unlike earlier (pre-1.9) versions of VLD, it is now acceptable to include _vld.h_ in every source file, or to include it in a common header that is included by many or all source files. Only one copy of the VLD code will be loaded into the process, regardless of how many source files include _vld.h_.
 
 VLD will detect memory leaks in your program whenever you run the debug version. When you run the program under the Visual C++ debugger, a report of all the memory leaks detected will be displayed in the debugger's output window when your program exits (the report can optionally be saved to a file instead, see _ReportFile_ under _Configuration Options_). Double-clicking on a source file's line number in the memory leak report will take you to that file and line in the editor window, allowing easy navigation of the code path leading up to the allocation that resulted in the memory leak.
 
-: **Note**: When you build release versions of your program, VLD will not be linked into the executable. So it is safe to leave _vld.h_ included in your source files when doing release builds. Doing so will not result in any performance degradation or any other undesirable overhead.
+> **Note**: When you build release versions of your program, VLD will not be linked into the executable. So it is safe to leave _vld.h_ included in your source files when doing release builds. Doing so will not result in any performance degradation or any other undesirable overhead.
