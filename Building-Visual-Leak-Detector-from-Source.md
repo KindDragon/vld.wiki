@@ -32,6 +32,8 @@ Once you have completed all of the above steps, your build environment should be
 **Executing Your Built vld.dll**
 When actually running the built project, vld.dll will expect to find the Debug Help Library as a private assembly. The private assembly must be located in the same directory as vld.dll (either the Release or Debug directory by default). Otherwise, when VLD is loaded, an error message will pop up indicating that the program failed to initialize, and you will see a message similar to the following in the debugger's output window:
 
-: _LDR: LdrpWalkImportDescriptor() failed to probe C:\Projects\vld\Release\vld.dll for its manifest, ntstatus 0xc0150002_
+```
+_LDR: LdrpWalkImportDescriptor() failed to probe C:\Projects\vld\Release\vld.dll for its manifest, ntstatus 0xc0150002_
+```
 
 To ensure that vld.dll finds the required private assembly, you need to copy _dbghelp.dll_ and _Microsoft.DTfW.DHL.manifest_ to the same directory that vld.dll is in.
