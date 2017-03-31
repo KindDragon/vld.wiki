@@ -1,0 +1,1 @@
+This project is looking for additional developers who have the time, knowledge, and talent, to help make VLD continue to be a useful utility for the Windows developer community. If you feel that you, then you fix bugs or implement new features and create pull request to project.
