@@ -12,9 +12,9 @@ _For all compiler versions take care to ensure that no junk characters get added
 
 To use VLD with your project, follow these simple steps:
 
-# In at least one C/C++ source file from your program, include the _vld.h_ header file. It should not matter which file you add the include statement to. It also should not matter in what order the header is included in relation to other headers. The only exception is _stdafx.h_ (or any other precompiled header). A precompiled header, such as stdafx.h, must always be the first header included in a source file, so _vld.h_ must be included after any precompiled headers. 
-# If your program contains one or more DLLs that you would also like to check for memory leaks, then also include _vld.h_ in at least one source file from each DLL to be included in leak detection. 
-# Build the debug version of your program. 
+1. In at least one C/C++ source file from your program, include the _vld.h_ header file. It should not matter which file you add the include statement to. It also should not matter in what order the header is included in relation to other headers. The only exception is _stdafx.h_ (or any other precompiled header). A precompiled header, such as stdafx.h, must always be the first header included in a source file, so _vld.h_ must be included after any precompiled headers. 
+2. If your program contains one or more DLLs that you would also like to check for memory leaks, then also include _vld.h_ in at least one source file from each DLL to be included in leak detection. 
+3. Build the debug version of your program. 
 
 : **Note**: Unlike earlier (pre-1.9) versions of VLD, it is now acceptable to include _vld.h_ in every source file, or to include it in a common header that is included by many or all source files. Only one copy of the VLD code will be loaded into the process, regardless of how many source files include _vld.h_.
 
