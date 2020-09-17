@@ -7,5 +7,5 @@ In the memory leak report, the callstack contains many lines that say **"File an
 How can I see the call stack including file names and line numbers ? I can only see the address of call stack
 > Go into 'Project Settings->Linker->Debugging->Generate Debug Info' and change that setting to "Generate Debug Information optimized for sharing and publishing (/DEBUG:FULL)"
 
-VLD crashes on output memory leaks with an ** Exception thrown at 0x7A047EAC (dbghelp.dll) in ... 0xC0000005*
+VLD crashes on output memory leaks with an `Exception thrown at 0x7A047EAC (dbghelp.dll) in ... 0xC0000005`
 > Go into 'Project Settings->Linker->Debugging->Generate Debug Info' and change that setting to "Generate Debug Information optimized for sharing and publishing (/DEBUG:FULL)"
